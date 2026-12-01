@@ -1,0 +1,23 @@
+{
+    "name": "ebrana/php-cs-fixer-config",
+    "description": "The eBRANA coding standard for PHP-CS-Fixer: one rule set and one fixer version for all eBRANA PHP projects.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["php-cs-fixer", "coding standard", "code style"],
+    "require": {
+        "php": ">=8.4",
+        "friendsofphp/php-cs-fixer": "~3.95.32"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ebrana\\CsFixerConfig\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs-fix": "php-cs-fixer fix"
+    }
+}
